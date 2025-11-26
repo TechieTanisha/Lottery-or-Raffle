@@ -19,3 +19,8 @@ The vision of Lottery or Raffle is to serve as an educational starting point for
 - Support multiple concurrent lotteries or raffles with varying ticket prices and prize structures.  
 - Build a frontend dApp for users to easily enter, monitor, and verify lottery results.  
 - Extend access control and governance so a DAO or community can manage and operate the lottery. 
+
+
+Contract Address : 0xf8e81D47203A594245E36C48e151709F0C19fBe8
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/e0bf386f-df18-444a-a414-7d2407eeba64" />
